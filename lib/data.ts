@@ -18,18 +18,18 @@ export const projects: Project[] = [
       'A dashboard for tracking loan applications, repayment schedules, and borrower risk profiles, built for a fintech use case.',
     status: 'live',
     stack: ['React', 'Next.js', 'TypeScript', 'Tailwind'],
-    liveUrl: '#',
-    repoUrl: '#',
+    liveUrl: 'https://loan-dashboard-nu.vercel.app/',
+    repoUrl: 'https://github.com/otemure/loan-dashboard',
   },
   {
     filename: 'invoice-gen.tsx',
     title: 'Invoice generator',
     description:
       'A tool for creating, previewing, and exporting professional invoices as PDF, with line-item calculations handled client-side.',
-    status: 'in-progress',
+    status: 'live',
     stack: ['React', 'TypeScript', 'Tailwind'],
-    liveUrl: '#',
-    repoUrl: '#',
+    liveUrl: 'https://invoice-generator-six-theta-13.vercel.app/',
+    repoUrl: 'https://github.com/otemure/invoice-generator',
   },
   {
     filename: 'portfolio.tsx',
@@ -38,8 +38,8 @@ export const projects: Project[] = [
       'The landing page you are looking at right now — a hand-built portfolio styled after a code editor.',
     status: 'live',
     stack: ['Next.js', 'TypeScript', 'Tailwind'],
-    liveUrl: '#',
-    repoUrl: '#',
+    liveUrl: 'https://portfolio-landing-tawny-six.vercel.app/',
+    repoUrl: 'https://github.com/otemure/portfolio-landing',
   },
 ];
 
